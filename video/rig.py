@@ -19,37 +19,48 @@ UPPER, FORE, HAND = 31.0, 29.0, 7.5
 SKIN = (0.91, 0.72, 0.58)
 SUIT = (0.17, 0.18, 0.20)
 
+# Paleta padrão única para todos os personagens (pedido do canal: as cores não mudam de um personagem
+# para outro; o que muda é o estilo da roupa, o cabelo e se é homem ou mulher). Tons frios e discretos
+# que combinam com o grade misterioso.
+TOP = (0.30, 0.45, 0.54)      # camiseta / maiô / blusa
+BOTTOM = (0.19, 0.23, 0.29)   # calção / calça
+HAIR = (0.23, 0.16, 0.12)
+SHOE = (0.22, 0.22, 0.24)
+GEAR = (0.20, 0.24, 0.30)     # tubo do snorkel, alças
+
 OUTFITS = {
     # tronco, braço, perna, pé, tipo de pé, cabelo, capuz, máscara, cilindro, faixa, calção, mãos
     "diver": dict(top=SUIT, arm=SUIT, leg=SUIT, foot=(0.95, 0.55, 0.20), feet="fins", hair=None, hood=SUIT,
                   mask=True, tank=(0.80, 0.82, 0.84), band=(0.95, 0.55, 0.20), shorts=None, hand=SUIT),
-    "swimmer": dict(top=(0.20, 0.42, 0.62), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.30, 0.20, 0.14),
-                    hood=None, mask=False, tank=None, band=None, shorts=(0.16, 0.22, 0.34), hand=SKIN),
-    "friend": dict(top=(0.82, 0.30, 0.26), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.12, 0.10, 0.09),
-                   hood=None, mask=False, tank=None, band=None, shorts=(0.20, 0.24, 0.30), hand=SKIN),
-    "snorkel": dict(top=(0.20, 0.42, 0.62), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.30, 0.20, 0.14),
-                    hood=None, mask=True, tank=None, band=None, shorts=(0.16, 0.22, 0.34), hand=SKIN, snorkel=True),
-    "snorkel2": dict(top=(0.85, 0.55, 0.20), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.12, 0.10, 0.09),
-                     hood=None, mask=True, tank=None, band=None, shorts=(0.30, 0.30, 0.32), hand=SKIN, snorkel=True),
-    # amiga: cabelo comprido preso em rabo de cavalo, maiô
-    "amiga": dict(top=(0.80, 0.34, 0.42), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.24, 0.14, 0.09),
+    # homem: camiseta de manga curta + calção
+    "swimmer": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR,
+                    hood=None, mask=False, tank=None, band=None, shorts=BOTTOM, hand=SKIN),
+    # outro homem: regata (sem manga) + calção, cabelo curtinho
+    "friend": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR, hair_style="buzz",
+                   sleeveless=True, hood=None, mask=False, tank=None, band=None, shorts=BOTTOM, hand=SKIN),
+    "snorkel": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR,
+                    hood=None, mask=True, tank=None, band=None, shorts=BOTTOM, hand=SKIN, snorkel=True),
+    "snorkel2": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR, hair_style="buzz",
+                     sleeveless=True, hood=None, mask=True, tank=None, band=None, shorts=BOTTOM, hand=SKIN,
+                     snorkel=True),
+    # mulher: maiô inteiro, cabelo comprido preso
+    "amiga": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR,
                   hood=None, mask=False, tank=None, band=None, shorts=None, hand=SKIN, long_hair=True),
-    "lifeguard": dict(top=(0.88, 0.22, 0.20), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.55, 0.40, 0.22),
-                      hood=None, mask=False, tank=None, band=None, shorts=(0.95, 0.80, 0.22), hand=SKIN),
-    "stockings": dict(top=(0.88, 0.22, 0.20), arm=SKIN, leg=(0.55, 0.40, 0.33), foot=(0.55, 0.40, 0.33), feet="bare",
-                      hair=(0.55, 0.40, 0.22), hood=None, mask=False, tank=None, band=None,
-                      shorts=(0.95, 0.80, 0.22), hand=SKIN),
-    "lycra": dict(top=(0.12, 0.20, 0.44), arm=(0.12, 0.20, 0.44), leg=(0.12, 0.20, 0.44), foot=SKIN, feet="bare",
-                  hair=(0.30, 0.20, 0.14), hood=None, mask=False, tank=None, band=(0.30, 0.70, 0.85),
-                  shorts=None, hand=SKIN),
-    "casual": dict(top=(0.88, 0.86, 0.80), arm=(0.88, 0.86, 0.80), leg=(0.30, 0.34, 0.42), foot=(0.30, 0.22, 0.18),
-                   feet="boots", hair=(0.40, 0.28, 0.18), hood=None, mask=False, tank=None, band=None, shorts=None,
-                   hand=SKIN),
-    "doctor": dict(top=(0.93, 0.95, 0.96), arm=(0.93, 0.95, 0.96), leg=(0.35, 0.45, 0.55), foot=(0.25, 0.25, 0.28),
+    "lifeguard": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR,
+                      hood=None, mask=False, tank=None, band=None, shorts=BOTTOM, hand=SKIN),
+    "stockings": dict(top=TOP, arm=SKIN, leg=(0.55, 0.40, 0.33), foot=(0.55, 0.40, 0.33), feet="bare",
+                      hair=HAIR, hood=None, mask=False, tank=None, band=None, shorts=BOTTOM, hand=SKIN),
+    # roupa de lycra (corpo inteiro)
+    "lycra": dict(top=TOP, arm=TOP, leg=TOP, foot=SKIN, feet="bare", hair=HAIR, hood=None, mask=False, tank=None,
+                  band=None, shorts=None, hand=SKIN),
+    # roupa comum: camisa de manga longa + calça + sapato
+    "casual": dict(top=TOP, arm=TOP, leg=BOTTOM, foot=SHOE, feet="boots", hair=HAIR, hood=None, mask=False,
+                   tank=None, band=None, shorts=None, hand=SKIN),
+    "doctor": dict(top=(0.93, 0.95, 0.96), arm=(0.93, 0.95, 0.96), leg=BOTTOM, foot=SHOE,
                    feet="boots", hair=(0.55, 0.55, 0.55), hood=None, mask=False, tank=None, band=None, shorts=None,
                    hand=SKIN),
-    "kid": dict(top=(0.95, 0.70, 0.22), arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=(0.75, 0.55, 0.25),
-                hood=None, mask=False, tank=None, band=None, shorts=(0.20, 0.45, 0.55), hand=SKIN),
+    "kid": dict(top=TOP, arm=SKIN, leg=SKIN, foot=SKIN, feet="bare", hair=HAIR,
+                hood=None, mask=False, tank=None, band=None, shorts=BOTTOM, hand=SKIN),
     "oldtime": dict(top=(0.62, 0.52, 0.40), arm=(0.62, 0.52, 0.40), leg=(0.45, 0.38, 0.30), foot=(0.25, 0.20, 0.15),
                     feet="boots", hair=(0.25, 0.20, 0.15), hood=None, mask=False, tank=None, band=None, shorts=None,
                     hand=SKIN),
@@ -409,6 +420,9 @@ def _hair(ctx, R, o, a, t):
         pts = [(R * 0.78, -R * 0.52), (R * 0.45, -R * 0.98), (-R * 0.30, -R * 1.12), (-R * 1.02, -R * 0.62),
                (-R * 1.10, R * 0.10), (-R * 0.80, R * 0.45), (-R * 0.42, R * 0.18), (-R * 0.10, -R * 0.12),
                (R * 0.35, -R * 0.42)]
+    elif o.get("hair_style") == "buzz":
+        pts = [(R * 0.70, -R * 0.62), (R * 0.45, -R * 1.02), (-R * 0.25, -R * 1.10), (-R * 0.92, -R * 0.70),
+               (-R * 1.02, -R * 0.15), (-R * 0.72, R * 0.15), (-R * 0.40, -R * 0.30), (R * 0.20, -R * 0.55)]
     else:
         pts = [(R * 0.80, -R * 0.50), (R * 0.55, -R * 0.98), (-R * 0.20, -R * 1.14), (-R * 0.95, -R * 0.72),
                (-R * 1.06, -R * 0.05), (-R * 0.82, R * 0.40), (-R * 0.52, R * 0.20), (-R * 0.30, -R * 0.20),
@@ -439,7 +453,7 @@ def _hair(ctx, R, o, a, t):
         ctx.stroke()
         ctx.new_sub_path()
         ctx.arc(-R * 0.95, -R * 0.42, 2.0, 0, 2 * math.pi)
-        rgba(ctx, (0.85, 0.30, 0.35), a)
+        rgba(ctx, GEAR, a)
         ctx.fill()
 
 
@@ -520,7 +534,7 @@ def figure(ctx, x, y, s, p, outfit="swimmer", facing=1, a=1.0, ground=True, shad
         wf = [4.6 * g, 4.6 * g, 3.4 * g, 3.5 * g, 2.7 * g]
         _limb(ctx, chain, wb, wf, o["arm"], a, dark)
         _hand_shape(ctx, wrist, hand, o["hand"], a, dark, 1)
-        if o["top"] != o["arm"] and o["arm"] == SKIN and not female:
+        if o["top"] != o["arm"] and o["arm"] == SKIN and not female and not o.get("sleeveless"):
             end = (sh[0] + (elbow[0] - sh[0]) * 0.48, sh[1] + (elbow[1] - sh[1]) * 0.48)
             mid = ((sh[0] + end[0]) / 2, (sh[1] + end[1]) / 2)
             _limb(ctx, [sh, mid, end], [6.0, 5.8, 5.6], [5.6, 5.8, 5.8], o["top"], a, dark)
@@ -692,7 +706,7 @@ def figure(ctx, x, y, s, p, outfit="swimmer", facing=1, a=1.0, ground=True, shad
             ctx.move_to(R * 0.95, R * 0.55)
             ctx.curve_to(R * 0.3, R * 0.9, -R * 0.4, R * 0.5, -R * 0.55, -R * 0.2)
             ctx.line_to(-R * 0.55, -R * 1.9)
-            rgba(ctx, (0.95, 0.60, 0.15), a)
+            rgba(ctx, GEAR, a)
             ctx.set_line_width(2.6)
             ctx.stroke()
         else:
