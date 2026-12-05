@@ -1,4 +1,4 @@
-# Tramontina — Capítulo 1: O ferreiro de Carlos Barbosa (piloto)
+# Tramontina — Capítulo 1: O ferreiro de Carlos Barbosa (piloto, v2)
 
 ## Roteiro de narração
 
@@ -22,11 +22,15 @@ Mas em fevereiro de 1939, tudo mudou. Valentin Tramontina morreu, aos quarenta e
 
 ## Fontes da pesquisa
 
-- Wikipedia (en): Valentin Tramontina — https://en.wikipedia.org/wiki/Valentin_Tramontina
-- Wikipédia (pt): Tramontina — https://pt.wikipedia.org/wiki/Tramontina
-- Italianismo: Tramontina, família italiana eternizou seu nome no país — https://italianismo.com.br/en/tramontina-familia-italiana-eternizou-seu-nome-no-pais/
+- Tramontina — Nossa história: https://global.tramontina.com/nossa-historia
+- InvestNews (05/01/2026): https://investnews.com.br/negocios/orgulho-gaucho-tramontina-internacionaliza-a-producao-sem-abrir-mao-do-comando-familiar/
+- Italianismo (20/06/2021): https://italianismo.com.br/tramontina-familia-italiana-eternizou-seu-nome-no-pais/
+- Forbes Brasil (24/01/2015): https://forbes.com.br/negocios/2015/01/clovis-tramontina-rei-das-panelas/
+- O Farroupilha (13/07/2023), exposição Linha do Tempo: https://www.ofarroupilha.com.br/ultimas-noticias/exposicao-linha-do-tempo-tramontina-narra-a-trajetoria-da-empresa-durante-mais-de-um-seculo/
+- Mundo das Marcas: https://mundodasmarcas.blogspot.com/2006/06/tramontina-viver-com-prazer.html
+- Wikipedia: https://en.wikipedia.org/wiki/Valentin_Tramontina · https://pt.wikipedia.org/wiki/Tramontina
 
-## Imagens e música (crédito / licença)
+## Imagens e música (crédito / origem)
 
 - serra1: Wikimedia Commons, CC BY 4.0 — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Serra_Ga%C3%BAcha_de_Bento_Gon%C3%A7alves.jpg/1920px-Serra_Ga%C3%BAcha_de_Bento_Gon%C3%A7alves.jpg
 - serra2: Wikimedia Commons, CC BY-SA 4.0 — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Vale_do_Quilombo_-_Serra_Ga%C3%BAcha.jpg/1920px-Vale_do_Quilombo_-_Serra_Ga%C3%BAcha.jpg
@@ -53,5 +57,12 @@ Mas em fevereiro de 1939, tudo mudou. Valentin Tramontina morreu, aos quarenta e
 - grind1: Rijksmuseum, CC0 — https://upload.wikimedia.org/wikipedia/commons/8/80/Messenslijper_aan_het_werk_bij_een_schoenmaker%2C_BI-1937-93-8-3.jpg
 - grind2: Rijksmuseum, CC0 — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Messenslijper_aan_het_werk_bij_een_schoenmaker_De_messenslijper%2C_RP-P-1972-263.jpg/1920px-Messenslijper_aan_het_werk_bij_een_schoenmaker_De_messenslijper%2C_RP-P-1972-263.jpg
 - knife2: Portable Antiquities Scheme, CC BY 2.0 — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Modern_Penknife_%28FindID_859944%29.jpg/1920px-Modern_Penknife_%28FindID_859944%29.jpg
-- Música: Kevin MacLeod — Winter Reflections (incompetech.com), CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Winter_Reflections.ogg
+- artesaos: Reprodução: Tramontina (global.tramontina.com) — https://prd-assets-portal.tramontina.com/img223_2_b3cd0d1728.png
+- fabrica_antiga: Reprodução: Tramontina (global.tramontina.com) — https://prd-assets-portal.tramontina.com/Historia_Tramontina_eb520ac063.png
+- canivete1930: Ilustração: Tramontina (global.tramontina.com) — https://prd-assets-portal.tramontina.com/Group_64_5b65a47e0f.png
+- exposicao: Foto: Divulgação / O Farroupilha — https://media.ofarroupilha.com.br/2023/07/abdf97f0-site-tramontina-1-800x445.jpg
+- logos: Reprodução: Mundo das Marcas — https://mundodasmarcas.blogspot.com/2006/06/tramontina-viver-com-prazer.html
+- Música: Kevin MacLeod — Winter Reflections (incompetech.com), CC BY 3.0
 - Narração: voz sintética (Microsoft Edge, pt-BR-AntonioNeural)
+
+Obs.: imagens marcadas no vídeo como "Imagem ilustrativa" são genéricas (ferreiros, bigorna), usadas por falta de fotos da ferraria original.
